@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti</title>
+
+<style>
+body{
+  background-color: black;
+  color: #ffb6c1;
+  font-family: "Courier New", monospace;
+  font-size: 28px;
+  text-align: center;
+  margin-top: 120px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="poema"></div>
+
+<script>
+const texto = `
+Llegaste sin hacer ruido,
+pero cambiaste todo.
+
+Como la luz entrando por la ventana,
+como calma después del ruido.
+
+Y si el mundo se vuelve pesado,
+que sepas algo:
+
+siempre habrá un lugar
+donde eres paz.
+hay personas que pesan y otras que engañan
+y luego estas tu...
+que transformas.
+
+Si un dia el mundo pesa demasiado,
+si el ruido no te deja respirar
+recuerda esto:
+existe un lugar tranquilo
+donde el tiempo no duele,
+donde todo esta en paz.
+
+Ese lugar vive dentro de ti.
+y si alguna vez lo olvidas,
+si alguna vez te pierdes,
+regresa a estas palabras:
+
+Eres luz en dias nublados,
+eres calma en medio del caos
+eres fuerza cuando todo pesa,
+eres paz incluso en la tormenta.
+
+te quiero muchoooooo
+
+`;
+
+let i = 0;
+
+function escribir() {
+  if (i < texto.length) {
+    document.getElementById("poema").innerHTML += texto.charAt(i);
+    i++;
+    setTimeout(escribir, 50);
+  }
+}
+
+escribir();
+</script>
+
+</body>
+</html>
